@@ -195,24 +195,79 @@
   .step-desc  { font-size:11px; color:var(--muted); line-height:1.6; }
 
   /* PRINT / PDF STYLES */
-  @media print {
-    body { background:#fff !important; color:#000 !important; }
-    .countdown-banner,.install-banner,.api-bar,.settings-btn,
-    .refresh-btn,.pdf-btn,.briefing-overlay,.toast,
-    .modal-overlay { display:none !important; }
-    .panel { border:1px solid #ccc !important; background:#fff !important; break-inside:avoid; }
-    .panel-title { color:#0d1526 !important; border-bottom:2px solid #00c48a !important; }
-    .market-strip { background:#f0f0f0 !important; }
-    .market-card  { background:#fff !important; }
-    .terminal     { background:#f8f8f8 !important; color:#006600 !important; }
-    canvas { max-width:100% !important; }
-    footer { border-top:1px solid #ccc !important; color:#666 !important; }
-    .header { background:#0d1526 !important; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-  }
-  .earn-row { display:flex; justify-content:space-between; align-items:center; padding:6px 0; border-bottom:1px solid var(--border); font-size:12px; }
-  .earn-row:last-child { border:none; }
-  .earn-sector { color:var(--text); }
-  .earn-val { font-weight:700; font-family:var(--font-mono); }
+  @media print { 
+
+  * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; } 
+
+  body { background:#ffffff !important; color:#000000 !important; } 
+
+  .countdown-banner, .install-banner, .api-bar, 
+
+  .settings-btn, .refresh-btn, .briefing-overlay, 
+
+  .toast, .modal-overlay, .terminal { display:none !important; } 
+
+  .header { background:#0d1526 !important; color:#ffffff !important; } 
+
+  .market-strip { background:#f0f0f0 !important; } 
+
+  .market-card { background:#ffffff !important; border:1px solid #ccc !important; } 
+
+  .market-label { color:#666 !important; } 
+
+  .market-price { color:#000 !important; } 
+
+  .up { color:#006600 !important; } 
+
+  .down { color:#cc0000 !important; } 
+
+  .main { display:block !important; } 
+
+  .panel { background:#ffffff !important; border:1px solid #ccc !important; margin-bottom:12px !important; page-break-inside:avoid !important; } 
+
+  .panel-title { color:#0d1526 !important; border-bottom:2px solid #00c48a !important; background:#f8f8f8 !important; } 
+
+  .panel-title span { color:#0d1526 !important; } 
+
+  .signal-card { background:#ffffff !important; } 
+
+  .signal-card.buy { border-color:#006600 !important; } 
+
+  .signal-card.avoid { border-color:#cc0000 !important; } 
+
+  .signal-etf.buy { color:#006600 !important; } 
+
+  .signal-etf.avoid { color:#cc0000 !important; } 
+
+  .signal-key { color:#666 !important; } 
+
+  .badge-buy { background:#e6f4ea !important; color:#006600 !important; } 
+
+  .badge-avoid { background:#fce8e6 !important; color:#cc0000 !important; } 
+
+  .rankings-table th { background:#0d1526 !important; color:#ffffff !important; } 
+
+  .rankings-table td { color:#000000 !important; } 
+
+  .sig-buy { color:#006600 !important; } 
+
+  .sig-avoid { color:#cc0000 !important; } 
+
+  .risk-card, .perf-stat, .step-card, .strategy-card { background:#f8f8f8 !important; border-color:#ccc !important; } 
+
+  .risk-label, .perf-label, .step-desc, .strat-desc { color:#333 !important; } 
+
+  .perf-num { color:#006600 !important; } 
+
+  .eli5-box { background:#f0f8f4 !important; color:#000000 !important; } 
+
+  .cycle-name { color:#333 !important; } 
+
+  canvas { max-width:100% !important; } 
+
+  footer { color:#666 !important; border-top:1px solid #ccc !important; } 
+
+} 
 
   /* RANKINGS TABLE */
   .rankings-table { width:100%; border-collapse:collapse; font-size:11px; min-width:600px; }
